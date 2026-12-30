@@ -1,0 +1,6 @@
+*.vdi
+*.iso
+*.nvram
+*.key
+*.csv
+.env
